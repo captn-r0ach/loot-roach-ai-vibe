@@ -1,0 +1,1 @@
+/home/eknovitz/projects/loot-goblin-ai/target/debug/libloot_roach.rlib: /home/eknovitz/projects/loot-goblin-ai/src/lib.rs /home/eknovitz/projects/loot-goblin-ai/src/output.rs /home/eknovitz/projects/loot-goblin-ai/src/patterns.rs /home/eknovitz/projects/loot-goblin-ai/src/scanner.rs /home/eknovitz/projects/loot-goblin-ai/src/scorer.rs
